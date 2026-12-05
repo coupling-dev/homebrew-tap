@@ -1,26 +1,26 @@
 class Archfit < Formula
   desc "Architecture-fitness checks for AI agents and CI"
   homepage "https://github.com/coupling-dev/archfit"
-  version "0.10.4"
+  version "0.10.5"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/coupling-dev/archfit/releases/download/v#{version}/archfit-v#{version}-darwin-arm64"
-      sha256 "465587cddbaf0b1ac16db01f7ca6ae0b3fa420d1df3e34903bf9f11212504ee5"
+      sha256 "3fc453a8726014a6c6e46a68805b6a55aedd2593072c8c86db0e64c0c96fd80e"
     else
       url "https://github.com/coupling-dev/archfit/releases/download/v#{version}/archfit-v#{version}-darwin-amd64"
-      sha256 "c748476cb8b2d9d5d3ae31082143dd55be4cfe49e6949ea849fff0e4637339d8"
+      sha256 "35e914b14e604ae1fb87f21744f18c9b018f51a67def727819bfcb0140e53475"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/coupling-dev/archfit/releases/download/v#{version}/archfit-v#{version}-linux-arm64"
-      sha256 "5d2eca0ed2ca36935fbd93babd8b95e7836e94777c25bab6ee4fe5e8be972af8"
+      sha256 "0d80a572f7c33461262be5930fd8f88014a6dc31c38925427cd07c0fa3454030"
     else
       url "https://github.com/coupling-dev/archfit/releases/download/v#{version}/archfit-v#{version}-linux-amd64"
-      sha256 "c2737bc645d4b6fab3851a5de8284f3b56361130da0ad06faacd8638d6058ed0"
+      sha256 "4645d145f165b393d4d82a22d70852c40397fafec3af2623e6eb6f141d6c8bac"
     end
   end
 
